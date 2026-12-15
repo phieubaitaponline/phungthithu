@@ -537,7 +537,29 @@ header.topbar{background:rgba(255,255,255,.72); border-bottom:2px solid rgba(226
 .gui-tt{margin:16px auto 0;max-width:640px;padding:10px 16px;border-radius:12px;font-weight:700;text-align:center;line-height:1.45;background:#FFF6E0;color:#7A5200;border:1px solid #F3DFA8}
 .gui-tt:empty{display:none}
 .gui-tt.xong{background:#E6F6EA;color:#1E6B34;border-color:#BFE3C8}
-</style></head>
+</style><style id="dt-hep">
+/* 15/12/2026: vừa màn hình điện thoại (Zalo) – chữ dài tự xuống dòng, bảng cuộn ngang khi cần, không tràn khung */
+.mh{overflow-wrap:anywhere;}
+.ml-col,.ml-it,.opts>.opt{min-width:0;}
+.ml-it,.opt{overflow-wrap:break-word;}
+table.tf{display:block; max-width:100%; overflow-x:auto; -webkit-overflow-scrolling:touch;}
+table.tf>tbody{display:table; width:100%; border-collapse:separate; border-spacing:0 10px;}
+table.tf.tk th{white-space:normal; overflow-wrap:normal; word-break:normal; line-height:1.15; vertical-align:bottom; padding:0 6px;}
+@media (max-width:600px){
+  .opt{overflow-wrap:anywhere;}
+  .opt.word .w{font-size:clamp(1.1rem,6.2vw,2rem); overflow-wrap:anywhere; line-height:1.15;}
+  .opt.word{padding-top:60px;}
+  .ml-it{font-size:.95rem; padding:10px 8px; overflow-wrap:anywhere;}
+  table.tf>tbody{border-spacing:0 6px;}
+  table.tf td{overflow-wrap:break-word;}
+  table.tf.tk{font-size:1rem;}
+  table.tf.tk th{font-size:clamp(.85rem,3.4vw,1.6rem); padding:0 3px;}
+  table.tf.tk td:first-child{padding:8px 6px 8px 10px; min-width:5em;}
+  table.tf.tk td.c{min-width:0; padding:6px 3px;}
+  table.tf.tk .tfb{width:38px; height:38px; font-size:1.2rem;}
+}
+</style>
+</head>
 <body class="part-nhan-biet">
 <header class="topbar">
   <div class="teacher"><img src="avatar.jpg" alt="Ảnh giáo viên"><div class="tinfo"><b style="white-space:nowrap;font-size:.9em;letter-spacing:-.2px">TRƯỜNG THPT BẾ VĂN ĐÀN</b><span aria-label="Họ và tên"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:6px;fill:none;stroke:#8A1C3B;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>PHÙNG THỊ THU</span><br><span><svg viewBox="0 0 24 24" aria-hidden="true" style="width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:6px;fill:none;stroke:#8A1C3B;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.2V16c0 1.6 2.7 3 6 3s6-1.4 6-3v-4.8"/></svg>Giáo viên Hoá học</span><br><span style="white-space:nowrap;font-size:.86em;letter-spacing:-.15px"><svg viewBox="0 0 24 24" aria-hidden="true" style="width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:6px;fill:none;stroke:#8A1C3B;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 7l8.5 6 8.5-6"/></svg><a href="mailto:phungthithucb10@gmail.com">phungthithucb10@gmail.com</a></span><br><span><svg viewBox="0 0 24 24" aria-hidden="true" style="width:1.05em;height:1.05em;vertical-align:-0.17em;margin-right:6px;fill:none;stroke:#8A1C3B;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round"><path d="M5 3.5h3.5l2 5-2.4 1.6a11 11 0 005.8 5.8l1.6-2.4 5 2V19a2 2 0 01-2 2A17 17 0 013 5.5a2 2 0 012-2z"/></svg><a href="tel:0914595325">0914 595 325</a></span></div></div>
